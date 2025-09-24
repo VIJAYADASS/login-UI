@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="w-full max-w-md bg-white p-6 rounded-2xl shadow-lg">
+      <h2 class="text-2xl font-bold text-center mb-4">Login</h2>
+
+      <input
+        id="loginEmail"
+        type="email"
+        placeholder="Email"
+        class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-green-300"
+      />
+      <input
+        id="loginPassword"
+        type="password"
+        placeholder="Password"
+        class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-green-300"
+      />
+
+      <button
+        onclick="login()"
+        class="w-full bg-green-500 text-white py-2 rounded-lg hover:bg-green-600"
+      >
+        Login
+      </button>
+
+      <p class="text-sm text-center mt-3 text-blue-500 hover:underline">
+        <a href="forgot.html">Forgot Password?</a>
+      </p>
+
+      <p class="text-sm text-center mt-3">
+        Don’t have an account?
+        <a href="Signup.html" class="text-blue-500 hover:underline">Sign Up</a>
+      </p>
+    </div>
+
+    <script src="Logical.js"></script>
+  </body>
+</html>

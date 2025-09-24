@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Forgot Password</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="w-full max-w-md bg-white p-6 rounded-2xl shadow-lg">
+      <h2 class="text-2xl font-bold text-center mb-4">Forgot Password</h2>
+
+      <input
+        id="forgotEmail"
+        type="email"
+        placeholder="Enter your email"
+        class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-yellow-300"
+      />
+      <button
+        onclick="sendCode()"
+        class="w-full bg-yellow-500 text-white py-2 rounded-lg hover:bg-yellow-600"
+      >
+        Send Code
+      </button>
+
+      <input
+        id="resetCode"
+        type="text"
+        placeholder="Enter 5-digit code"
+        class="w-full mt-3 mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-yellow-300 hidden"
+      />
+      <button
+        id="verifyBtn"
+        onclick="verifyCode()"
+        class="w-full bg-green-500 text-white py-2 rounded-lg hover:bg-green-600 hidden"
+      >
+        Verify Code
+      </button>
+
+      <p class="text-sm text-center mt-3">
+        <a href="Login.html" class="text-blue-500 hover:underline"
+          >Back to Login</a
+        >
+      </p>
+    </div>
+
+    <script src="Logical.js"></script>
+  </body>
+</html>
