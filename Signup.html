@@ -9,41 +9,39 @@
     <div class="w-full max-w-md bg-white p-6 rounded-2xl shadow-lg">
       <h2 class="text-2xl font-bold text-center mb-4">Sign Up</h2>
 
-      <!-- Sign-up form -->
-      <form id="signupForm">
-        <input
-          id="signupName"
-          type="text"
-          placeholder="Name"
-          class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-blue-300"
-        />
-        <input
-          id="signupEmail"
-          type="email"
-          placeholder="Email"
-          class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-blue-300"
-        />
-        <input
-          id="signupPassword"
-          type="password"
-          placeholder="Password"
-          oninput="checkStrength()"
-          class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-blue-300"
-        />
+      <input
+        id="signupName"
+        type="text"
+        placeholder="Name"
+        class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-blue-300"
+      />
+      <input
+        id="signupEmail"
+        type="email"
+        placeholder="Email"
+        class="w-full mb-3 px-4 py-2 border rounded-lg focus:ring focus:ring-blue-300"
+      />
+      <input
+        id="signupPassword"
+        type="password"
+        placeholder="Password"
+        class="w-full mb-1 px-4 py-2 border rounded-lg focus:ring focus:ring-blue-300"
+      />
 
-        <!-- Password strength bar -->
-        <div class="w-full bg-gray-200 rounded-lg mb-3">
-          <div id="strengthBar" class="h-2 rounded-lg"></div>
-        </div>
-        <p id="strengthText" class="text-sm mb-3 text-gray-600"></p>
+      <!-- Password conditions -->
+      <ul class="text-sm text-gray-600 mb-3 list-disc pl-5">
+        <li id="rule-length">* At least 8 characters</li>
+        <li id="rule-upper">* One uppercase letter</li>
+        <li id="rule-lower">* One lowercase letter</li>
+        <li id="rule-special">* One special character (!@#$%^&*)</li>
+      </ul>
 
-        <button
-          type="submit"
-          class="w-full bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600"
-        >
-          Sign Up
-        </button>
-      </form>
+      <button
+        onclick="signup()"
+        class="w-full bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600"
+      >
+        Sign Up
+      </button>
 
       <p class="text-sm text-center mt-3">
         Already have an account?
@@ -51,8 +49,8 @@
       </p>
     </div>
 
-    <!-- ✅ Scripts -->
+    <!-- Scripts -->
     <script src="Validation.js"></script>
-    <script src="Validation_v2.js"></script>
+    <script src="passwordRules.js"></script>
   </body>
 </html>
